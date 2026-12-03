@@ -1,46 +1,11 @@
-📦 Ocean Inventory Manager
+### 💻 Featured Projects
 
-Developed by OCEAN CODES
+#### 📦 [Ocean Inventory Manager](https://github.com/Oceancreation/Ocean-Inventory-Manager)
+A Python-based inventory management application built with CustomTkinter, Pandas, SQLite and OpenPyXL.
 
-A Python-based inventory management application designed to help users organize and manage inventory.
+- Inventory management
+- Excel spreadsheet support
+- Product data handling
+- Low-stock threshold configuration
 
-🛠️ Built With
-
-* Python
-* CustomTkinter
-* Pandas
-* SQLite
-* OpenPyXL
-
-✨ Project Details
-
-* Inventory management
-* Excel spreadsheet support
-* Product data handling
-* Low-stock threshold configuration
-
-🚀 Installation
-
-Clone the repository:
-
-git clone YOUR_REPOSITORY_URL
-
-Install dependencies:
-
-pip install -r requirements.txt
-
-Run the application:
-
-python ocean.py
-
-👨‍💻 Developer
-
-OCEAN CODES
-
-GitHub: https://github.com/Oceancreation
-
-X: https://x.com/ocean3b2
-
-⸻
-
-Building. Learning. Creating
+More projects coming soon
